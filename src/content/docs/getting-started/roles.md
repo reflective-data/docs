@@ -13,6 +13,6 @@ Everyone has one of three roles, set by an account admin.
 
 Roles can apply to a whole account, or to a single project only (useful when someone should see just one project).
 
-Account admins change roles under **Settings → Account settings → Team**. They can't add or remove people; ask your Reflective Data account manager for that.
+Account admins add people, change roles and remove people under **Settings → Account settings → Team** (see [adding and removing people](/settings/account/#adding-and-removing-people)).
 
 See the full table in [Permissions](/reference/permissions/).

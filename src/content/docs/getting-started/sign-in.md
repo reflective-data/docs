@@ -3,7 +3,7 @@ title: Signing in
 description: How to sign in, and what to do if you can't.
 ---
 
-Access to the platform is **by invitation**. Nobody can register themselves: your Reflective Data account manager adds you, and you'll use the same email address to sign in.
+Access to the platform is **by invitation**. Nobody can register themselves: an account admin (or your Reflective Data account manager) adds you, you get an email with a sign-in link, and you use that same email address to sign in.
 
 ## Two ways to sign in
 

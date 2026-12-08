@@ -1,21 +1,31 @@
 ---
 title: Account settings and profile
-description: Rename the account, create projects, manage roles, and edit your profile.
+description: Rename the account, create projects, add people, get support and edit your profile.
 ---
 
 ## Account settings
 
 Open **Settings → Account settings** (account admins).
 
-- **Account name**: rename your account.
+- **Account name**: rename your account. The **account ID** (and each project's ID) is shown with a Copy button; support may ask for it.
 - **Projects**: create more projects. Each is a separate workspace with its own connection, code, dashboards, documents and pipelines.
-- **Team**: see who has access and change their **role** (admin, editor or viewer) for the account or for individual projects. Adding and removing people is done by your Reflective Data account manager; ask them and they'll invite your colleagues.
+- **Team**: see who has access, add people, change their [role](/getting-started/roles/), or remove them.
+
+### Adding and removing people
+
+Under **Team → Add a person**, enter their email, choose **Whole account** or one project, choose a role, and press **Add and invite**. Admins are always added to the whole account; for a single project the choice is editor or viewer. They get an email with a link to [sign in](/getting-started/sign-in/) with Google or an emailed code, using that same address.
+
+**Remove** next to a person takes their access away immediately, including in Explore. You can't remove yourself, and an account always keeps at least one admin.
 
 ## Profile
 
 Open **Settings → Profile** to change your display name. Your email address is your identity and can't be changed there.
 
 The same page has **Access tokens**: everything that acts as you from outside the app (the [command line](/cli/overview/), the [API](/cli/api/) and [AI apps](/agent/mcp/)). You can create tokens there and end any of them at any time.
+
+## Support
+
+**Settings → Support** has a link to these docs, a **ticket form** that emails support with your account and project IDs added automatically, and the address **support@reflectivedata.com** with the IDs to include if you write from your own mail app.
 
 ## Theme and sign out
 
