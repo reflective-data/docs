@@ -26,7 +26,7 @@ export default defineConfig({
           { slug: "index" }, { slug: "getting-started/sign-in" }, { slug: "getting-started/workspace" }, { slug: "getting-started/home" }, { slug: "getting-started/roles" },
         ] },
         { label: "Pipelines", collapsed: true, items: [
-          { slug: "pipelines/overview" }, { slug: "pipelines/add-a-pipeline" }, { slug: "pipelines/manage" },
+          { slug: "pipelines/overview" }, { slug: "pipelines/add-a-pipeline" }, { slug: "pipelines/manage" }, { slug: "pipelines/custom-code" },
         ] },
         { label: "Build (dbt)", collapsed: true, items: [
           { slug: "build/overview" }, { slug: "build/connect" }, { slug: "build/edit-and-run" }, { slug: "build/history" }, { slug: "build/schedules" },

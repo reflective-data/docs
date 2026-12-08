@@ -5,6 +5,8 @@ description: Copy data from the tools you use into your BigQuery on a schedule.
 
 **Pipelines** copy data from the tools you use (advertising platforms, analytics, CRMs, databases and hundreds more) into **your BigQuery**, on a schedule you choose. Once the data is there, the rest of the platform can work with it: build models in [Build](/build/overview/), analyse in [Explore](/explore/overview/), ask the [Agent](/agent/overview/).
 
+When no connector fits, you can write a [custom code pipeline](/pipelines/custom-code/) in Python and schedule it the same way.
+
 ## Before you start
 
 An **admin** turns Pipelines on once per project (**Pipelines → Enable Pipelines**). They choose the default BigQuery dataset where copied data lands. It's created for you if it doesn't exist, and it must be different from the dataset your dbt models write to, so raw data and models stay apart. The BigQuery connection must already be [set up](/build/connect/).
