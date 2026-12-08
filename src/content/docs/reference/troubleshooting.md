@@ -45,7 +45,7 @@ The other service has to allow embedding. For Looker Studio, enable embedding in
 
 ## Still stuck
 
-Open **Settings → Support** and send a ticket (your account and project IDs are added for you), or email support@reflectivedata.com with those IDs. Say what you did and what you saw (a screenshot helps).
+Open **Settings → Support** and submit a ticket (your account and project IDs are added for you), or email support@reflectivedata.com with those IDs. Say what you did and what you saw (a screenshot helps).
 
 ## "That repository already has code" when moving to GitHub
 

@@ -1,6 +1,6 @@
 ---
 title: Account settings and profile
-description: Rename the account, create projects, add people, get support and edit your profile.
+description: Rename the account, create projects, add people, billing, support and your profile.
 ---
 
 ## Account settings
@@ -23,9 +23,18 @@ Open **Settings → Profile** to change your display name. Your email address is
 
 The same page has **Access tokens**: everything that acts as you from outside the app (the [command line](/cli/overview/), the [API](/cli/api/) and [AI apps](/agent/mcp/)). You can create tokens there and end any of them at any time.
 
+## Billing
+
+**Settings → Billing**: billing details aren't shown in the app yet. For billing, payments, invoices or receipts, write to **billing@reflectivedata.com**.
+
 ## Support
 
-**Settings → Support** has a link to these docs, a **ticket form** that emails support with your account and project IDs added automatically, and the address **support@reflectivedata.com** with the IDs to include if you write from your own mail app.
+**Settings → Support** has:
+
+- A link to these docs.
+- A **ticket form**: choose a topic and priority and describe the problem. Your account and project IDs are included automatically, and the reply comes to the email address you sign in with.
+- The address **support@reflectivedata.com**, with the IDs to include if you write from your own mail app.
+- **Phone support** isn't part of every plan. Ask your account manager at **accounts@reflectivedata.com**.
 
 ## Theme and sign out
 
