@@ -5,7 +5,20 @@ description: Write your own SQL, save it as a chart or a view, and what "virtual
 
 ## SQL runner
 
+Open it from **SQL** in the sidebar, under Explore. The item is shown to account **admins**, who are the people allowed to run their own SQL.
+
 The **SQL runner** lets you write BigQuery SQL against your project's tables and see the result. You can turn the result into a chart, save it as a chart, or save it as a **virtual view**. The [query size](/explore/query-size/) shows next to **Run query** and the project's limit applies.
+
+## Saved queries
+
+The panel on the right of the SQL page keeps your own SQL snippets for the project.
+
+- **Save current** stores what is in the editor under a name you choose.
+- Click a saved query to put it in the editor. Nothing runs until you press **Run query**.
+- The **⋯** menu renames or deletes a query, or replaces its SQL with what is in the editor (**Update from editor**).
+- **Saved queries** at the top of the page hides or shows the panel.
+
+Only you see your saved queries. They are separate from **Save chart**, which saves a result as a chart that others in the project can open.
 
 ## Virtual views
 
