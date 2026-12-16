@@ -39,7 +39,9 @@ In the **Runs** panel choose a command and press **Run**:
 - **Models and options** (optional) limits what runs and how. Type a selector such as `my_model+` or `tag:daily` (`--select` is added for you), and optionally:
   - `--full-refresh` rebuilds incremental models from scratch (for example `ga4_events --full-refresh`, or just `--full-refresh` for everything);
   - `--fail-fast` stops at the first failure;
-  - `--exclude other_model` leaves something out.
+  - `--exclude other_model` leaves something out;
+  - `--vars '{start_date: "2025-03-01", end_date: "2025-03-07"}'` sets variables for your models for this run (put the value in quotes, as YAML or JSON; it can be up to 1,000 characters). Variables you don't pass keep the defaults from `dbt_project.yml`.
+
   Other dbt options aren't allowed, so a run can't be pointed anywhere else. **Full refresh** and **Stop at first failure** are also tick boxes next to the box, so you don't have to type them. The box is forgiving: a long dash typed by your keyboard (some keyboards turn `--` into one, even with spaces around it), a single dash (`-full-refresh`) or `--select` typed anywhere in the box (for example `--full-refresh --select my_model+`) are all understood.
 - **Source**: *Working copy* runs your files as they are now, including unsaved-to-GitHub changes; *Committed code* runs a fresh copy of what's on your branch.
 
