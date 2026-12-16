@@ -29,7 +29,7 @@ The same page has **Access tokens**: everything that acts as you from outside th
 
 ## Billing
 
-**Settings → Billing**: billing details aren't shown in the app yet. For billing, payments, invoices or receipts, write to **billing@reflectivedata.com**.
+**Settings → Billing**: billing details aren't shown in the app yet. For billing, payments, invoices or receipts, write to **billing@reflectivedata.com**. The page shows your **account ID** with a Copy button; include it in your message.
 
 ## Support
 

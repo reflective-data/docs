@@ -1,9 +1,9 @@
 ---
-title: Custom code pipelines
+title: Custom pipelines
 description: Write your own Python and run it on a schedule.
 ---
 
-When no connector does what you need, write the pipeline yourself: **Pipelines → + Add pipeline → Custom code**. It sits in the same list as your other pipelines, under **Custom code**. Editors and admins create, edit, run and read logs; viewers see the list and each pipeline's last result.
+When no connector does what you need, write the pipeline yourself: **Pipelines → + Add pipeline → Custom pipelines**. It sits in the same list as your other pipelines, under **Custom pipelines**. Editors and admins create, edit, run and read logs; viewers see the list and each pipeline's last result.
 
 ## The code
 
