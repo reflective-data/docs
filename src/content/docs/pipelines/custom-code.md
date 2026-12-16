@@ -52,4 +52,4 @@ The code has no access to anything by itself. To write to BigQuery, add `google-
 
 The schedule works as for other pipelines: daily at a set time, every few hours (optionally at set times), or only by hand, in the time zone you choose. Set the **memory** (up to 4 GB) and the **time limit** (up to one hour). One pipeline runs once at a time.
 
-If a scheduled run fails, the person who created the pipeline gets an email with the end of the log.
+If a scheduled run fails, the person who created the pipeline gets an email with the end of the log (they can switch this off under [Profile → Notifications](/settings/account/#notifications)).

@@ -7,7 +7,7 @@ BigQuery charges by the amount of data a query reads. So Explore shows it **befo
 
 ## The estimate
 
-Next to **Run query**, in both the explorer and the SQL runner, you'll see for example **Will process 1.2 GB**. It's an exact figure from BigQuery's own dry run of the very query you're about to run. A dry run reads nothing and costs nothing.
+Next to **Run query** (to its left in the SQL runner), you'll see for example **Will process 1.2 GB**. It's an exact figure from BigQuery's own dry run of the very query you're about to run. A dry run reads nothing and costs nothing.
 
 It updates as you change fields, filters or the SQL. If the query can't be estimated yet (for instance the SQL is still incomplete), nothing is shown.
 

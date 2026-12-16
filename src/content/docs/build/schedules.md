@@ -17,7 +17,7 @@ Press **+ New schedule** and set:
 ## What a scheduled run does
 
 - It runs the **committed code** on your branch (a fresh copy), never an unfinished working copy.
-- If a run **fails**, the person who created the schedule gets an email.
+- If a run **fails**, the person who created the schedule gets an email (they can switch this off under [Profile → Notifications](/settings/account/#notifications)).
 - If a run is already in progress for the project, the scheduled one is skipped.
 - After a successful scheduled run, [Explore](/explore/overview/) refreshes its models.
 

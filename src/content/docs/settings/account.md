@@ -21,6 +21,10 @@ Under **Team → Add a person**, enter their email, choose **Whole account** or 
 
 Open **Settings → Profile** to change your display name. If you haven't set one, signing in with Google fills in your Google name; a name you set yourself stays. Your email address is your identity and can't be changed there.
 
+### Notifications
+
+**Settings → Profile → Notifications** lets you choose what Reflective Data emails you about. Today that is a failed scheduled [dbt run](/build/overview/) and a failed scheduled [pipeline](/pipelines/overview/), each sent to the person who created the schedule. Everything is on until you switch it off, and a switch only changes your own notifications. Sign-in codes and invitations are always sent.
+
 The same page has **Access tokens**: everything that acts as you from outside the app (the [command line](/cli/overview/), the [API](/cli/api/) and [AI apps](/agent/mcp/)). You can create tokens there and end any of them at any time.
 
 ## Billing
