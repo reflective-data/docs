@@ -11,6 +11,21 @@ The [Agent](/agent/overview/) reads these documents too, so writing a definition
 
 Some notes aren't meant for AI: drafts, personal reminders, anything that would only confuse an answer. Every document has an **Available to the Agent (and connected AI apps)** tick box, on when you write it and again at the top of the document. Switch it off and the [Agent](/agent/overview/) and any AI app connected over [MCP](/agent/mcp/) can no longer see that document, neither its title nor its text. People in the project still can. Documents hidden from the Agent are marked **hidden from Agent** in the list. Editors and admins can change it at any time.
 
+## Agent guidelines
+
+Every project has one document called **Agent guidelines**, pinned to the top of the list. The Agent reads it in full before every answer. It starts with placeholders: replace them with how your business works. See [Writing Agent guidelines](/agent/guidelines/) for examples.
+
+## Help documents on a tool's page
+
+A document can be offered as help right where people work. When editing it, use **Show as help on** to pick:
+
+- a whole tool: Pipelines, Build, Explore, SQL, Google Analytics, Notebooks, Dashboards or Agent; or
+- **one pipeline or dashboard**, so it only shows when that one is open.
+
+On those pages, **Help docs** opens the documents in a side panel, so you can read them without leaving. Documents for the open pipeline or dashboard are listed first. Next to it, **Official docs** opens this documentation in a new tab. Editors and admins can start a new help document from the panel with **+ New help doc**.
+
+A dashboard's own documents show when you open it from **Dashboards**.
+
 ## Finding things
 
 The list works like [Dashboards](/dashboards/overview/): **sort** by *last opened*, *recently updated*, *recently created* or *A to Z* (remembered for you), and **search** titles and text.

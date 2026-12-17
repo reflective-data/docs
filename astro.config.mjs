@@ -34,11 +34,12 @@ export default defineConfig({
         { label: "Explore", collapsed: true, items: [
           { slug: "explore/overview" }, { slug: "explore/query-size" }, { slug: "explore/sql-and-views" },
         ] },
+        { label: "Google Analytics", collapsed: true, items: [{ slug: "google-analytics/overview" }] },
         { label: "Notebooks", collapsed: true, items: [{ slug: "notebooks/overview" }] },
         { label: "Dashboards", collapsed: true, items: [{ slug: "dashboards/overview" }] },
         { label: "Knowledge", collapsed: true, items: [{ slug: "knowledge/overview" }] },
         { label: "Agent", collapsed: true, items: [
-          { slug: "agent/overview" }, { slug: "agent/charts" }, { slug: "agent/setup" }, { slug: "agent/mcp" },
+          { slug: "agent/overview" }, { slug: "agent/guidelines" }, { slug: "agent/charts" }, { slug: "agent/setup" }, { slug: "agent/mcp" },
         ] },
         { label: "CLI & API", collapsed: true, items: [
           { slug: "cli/overview" }, { slug: "cli/commands" }, { slug: "cli/api" },

@@ -14,6 +14,8 @@ description: Who can do what, by role.
 | **Explore**: manage content | – | – | ✓ |
 | Turn on Explore | – | – | ✓ |
 | **Knowledge**: write, edit, delete | – | ✓ | ✓ |
+| **GA4**: see reports | ✓ | ✓ | ✓ |
+| **GA4**: add and remove properties and the key | – | – | ✓ |
 | **Build**: read code, run logs, schedules | ✓ | ✓ | ✓ |
 | **Build**: edit files, commit, pull, run dbt, manage schedules | – | ✓ | ✓ |
 | Choose where code lives (GitHub or managed), move to GitHub | – | – | ✓ |

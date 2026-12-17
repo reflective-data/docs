@@ -5,6 +5,8 @@ description: Ask questions about your data in plain language.
 
 The **Agent** answers questions about your data in plain language, shows its working, and draws charts you can download. It's available to **editors and admins**, once an admin has [set it up](/agent/setup/).
 
+It follows your project's [Agent guidelines](/agent/guidelines/), so fill those in first.
+
 ## Asking
 
 Open **Agent** (or use the ask box on [Home](/getting-started/home/)) and type a question, for example:
